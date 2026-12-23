@@ -1,0 +1,163 @@
+{
+  "roles": [
+    {
+      "id": "adviser",
+      "name": "Customer service adviser",
+      "plural": "Customer service advisers",
+      "wire": "blue",
+      "summary": "Answer customers clearly and write up contacts with less retyping, while keeping customer details out of prompts.",
+      "levels": [
+        {
+          "id": "beginner",
+          "minutes": 75,
+          "outcomes": [
+            "Say which Copilot Northline has approved and how to tell you are signed in to it",
+            "Remove customer details from a case note before using it in a prompt",
+            "Use Copilot to reword a reply you have already decided on"
+          ],
+          "activities": [
+            { "title": "Complete the module Using Microsoft Copilot safely and well", "minutes": 15 },
+            { "title": "Clean up five practice case notes and compare them with the marked versions", "minutes": 25 },
+            { "title": "Reword three past replies in plain English, checking each against the original", "minutes": 35 }
+          ],
+          "check": { "task": "Reply to three routine contacts using Copilot to draft the wording.", "who": "Team leader", "evidence": "The three prompts contain no customer details, and each reply matches the policy page it relies on." }
+        },
+        {
+          "id": "working",
+          "minutes": 120,
+          "outcomes": [
+            "Write a prompt with a goal, context, source and expectations for a common contact type",
+            "Spot promises, dates or amounts that Copilot has added without a source",
+            "Choose when not to use Copilot, such as a safeguarding concern or a legal threat"
+          ],
+          "activities": [
+            { "title": "Attend the 90-minute workshop", "minutes": 90 },
+            { "title": "Adapt two prompts from the library for your own queue and test each on three past contacts", "minutes": 30 }
+          ],
+          "check": { "task": "Handle ten contacts over two weeks, choosing where Copilot helps.", "who": "Quality coach", "evidence": "The normal quality score is held or better, and the adviser can explain one answer they rejected and why." }
+        },
+        {
+          "id": "confident",
+          "minutes": 150,
+          "outcomes": [
+            "Build and maintain a small set of tested prompts for the team",
+            "Coach a colleague through checking an answer without doing it for them",
+            "Report a pattern of wrong answers with examples others can repeat"
+          ],
+          "activities": [
+            { "title": "Test one shared prompt on ten past contacts and record what went wrong", "minutes": 60 },
+            { "title": "Sit with two colleagues while they use it and note where they get stuck", "minutes": 60 },
+            { "title": "Rewrite the prompt and add its checks to the team library", "minutes": 30 }
+          ],
+          "check": { "task": "Keep one shared prompt in use for a month.", "who": "Team leader and champion", "evidence": "A test record of ten contacts, the changes made as a result, and feedback from two colleagues who used it." }
+        }
+      ]
+    },
+    {
+      "id": "analyst",
+      "name": "Finance analyst",
+      "plural": "Finance analysts",
+      "wire": "orange",
+      "summary": "Explain numbers and build formulas faster, while keeping every figure traceable to its source.",
+      "levels": [
+        {
+          "id": "beginner",
+          "minutes": 80,
+          "outcomes": [
+            "Say why a figure from Copilot must be recalculated before it is used",
+            "Ask for a formula and test it on rows where you already know the answer",
+            "Recognise unpublished results and payroll data as information to keep out of prompts"
+          ],
+          "activities": [
+            { "title": "Complete the module Using Microsoft Copilot safely and well", "minutes": 15 },
+            { "title": "Ask for three formulas on the practice workbook and test each with normal, blank and negative values", "minutes": 40 },
+            { "title": "Mark up a Copilot summary of a practice cost report, tracing each figure to a cell", "minutes": 25 }
+          ],
+          "check": { "task": "Use one Copilot-written formula in a working file.", "who": "Senior analyst", "evidence": "A test table beside the formula shows expected and actual results, including a blank and a negative value." }
+        },
+        {
+          "id": "working",
+          "minutes": 135,
+          "outcomes": [
+            "Draft variance commentary from figures you have already checked",
+            "Separate what the figures show from what Copilot suggests as a cause",
+            "Record how Copilot was used so a reviewer can follow the work"
+          ],
+          "activities": [
+            { "title": "Attend the 90-minute workshop", "minutes": 90 },
+            { "title": "Draft commentary for a closed month and compare it with the version that was issued", "minutes": 45 }
+          ],
+          "check": { "task": "Prepare variance commentary for one cost centre at month end.", "who": "Finance manager", "evidence": "Every figure agrees to the ledger, every cause has a named person or document behind it, and the working note says where Copilot was used." }
+        },
+        {
+          "id": "confident",
+          "minutes": 180,
+          "outcomes": [
+            "Decide which steps of a monthly process suit Copilot and which need a fixed rule or formula",
+            "Design a check that would catch a wrong answer before it reaches a report",
+            "Show other analysts how to review Copilot-assisted work"
+          ],
+          "activities": [
+            { "title": "Map one monthly process and mark each step as Copilot, formula or person", "minutes": 60 },
+            { "title": "Run the process both ways for one closed month and compare time and errors", "minutes": 90 },
+            { "title": "Present the result to the team, including what did not work", "minutes": 30 }
+          ],
+          "check": { "task": "Change one step of a monthly process and run it for two months.", "who": "Finance manager", "evidence": "A before and after record of time and errors, and a control that a second analyst has tried to break." }
+        }
+      ]
+    },
+    {
+      "id": "manager",
+      "name": "People manager",
+      "plural": "People managers",
+      "wire": "green",
+      "summary": "Prepare for meetings and conversations, set fair expectations for the team, and keep decisions about people with people.",
+      "levels": [
+        {
+          "id": "beginner",
+          "minutes": 65,
+          "outcomes": [
+            "Explain Northline's rules on Copilot to the team in your own words",
+            "Use Copilot to plan an agenda or a message without naming individuals",
+            "Say which decisions about people must not be handed to Copilot"
+          ],
+          "activities": [
+            { "title": "Complete the module Using Microsoft Copilot safely and well", "minutes": 15 },
+            { "title": "Draft a team message and an agenda from the prompt library, then edit both", "minutes": 30 },
+            { "title": "Sort twelve management tasks into suitable, suitable with care and not suitable", "minutes": 20 }
+          ],
+          "check": { "task": "Run a ten-minute team talk on using Copilot safely.", "who": "Own line manager", "evidence": "Team members can name two things they would leave out of a prompt and who to ask when unsure." }
+        },
+        {
+          "id": "working",
+          "minutes": 130,
+          "outcomes": [
+            "Turn rough meeting notes into actions and check them with the people named",
+            "Prepare questions for a difficult conversation without sharing personal details",
+            "Notice one-sided or loaded wording in a draft and correct it"
+          ],
+          "activities": [
+            { "title": "Attend the 90-minute workshop", "minutes": 90 },
+            { "title": "Rewrite two practice feedback notes so each point rests on something observed", "minutes": 40 }
+          ],
+          "check": { "task": "Use Copilot to prepare two team meetings and their follow-up.", "who": "Own line manager", "evidence": "Attendees confirm the actions are right, and the prompts contain no health, conduct or pay details." }
+        },
+        {
+          "id": "confident",
+          "minutes": 150,
+          "outcomes": [
+            "Agree with the team where Copilot is used, where it is not, and how work is checked",
+            "Use team measures to decide on support, never to rank individuals",
+            "Raise a risk or a near miss so that others can learn from it"
+          ],
+          "activities": [
+            { "title": "Run a team session to list tasks and agree a rule for each", "minutes": 60 },
+            { "title": "Review the agreement after a month using examples from the team", "minutes": 60 },
+            { "title": "Share what changed with two other managers", "minutes": 30 }
+          ],
+          "check": { "task": "Put a team agreement in place and review it after a month.", "who": "Head of department", "evidence": "The written agreement, at least one change made after review, and a short team survey on whether the rules are clear." }
+        }
+      ]
+    }
+  ]
+}

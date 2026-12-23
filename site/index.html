@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Northline AI academy</title>
+  <meta name="description" content="A worked example of an AI learning academy for a fictional telecoms company.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/page-home.js"></script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="mark" href="index.html"><img src="icon.svg" alt="" width="32" height="32">Northline AI academy</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="pathways.html">Pathways</a></li>
+          <li><a href="module.html">Module</a></li>
+          <li><a href="assessment.html">Assessment</a></li>
+          <li><a href="prompts.html">Prompts</a></li>
+          <li><a href="facilitator.html">Workshop</a></li>
+          <li><a href="champions.html">Champions</a></li>
+          <li><a href="measurement.html">Measurement</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Learn to use Copilot in the job you already do</h1>
+        <p class="lead">Short practice for three roles at Northline, a fictional telecoms company with 2,000 staff. Pick your role and follow the line.</p>
+      </div>
+      <div id="wires" class="wires" aria-label="Pathways by role and level" role="group">
+        <noscript><p class="wrap"><a href="content/pathways.json">Read the pathways as a plain file</a></p></noscript>
+      </div>
+    </section>
+    <section class="wrap start">
+      <h2>Not sure where to start?</h2>
+      <p>Answer 12 questions. You will get a level, a reason for every answer and a place to join your pathway. It takes about ten minutes, and nothing you enter is saved or sent.</p>
+      <p><a class="button" href="assessment.html">Take the skills assessment</a></p>
+    </section>
+    <section class="wrap">
+      <h2>What is in the academy</h2>
+      <div class="contents">
+        <div>
+          <h3>For learners</h3>
+          <dl>
+            <dt><a href="module.html">Using Microsoft Copilot safely and well</a></dt>
+            <dd>A 15-minute module. Improve a weak prompt, find mistakes in an answer and decide what not to paste in.</dd>
+            <dt><a href="prompts.html">Prompt library</a></dt>
+            <dd>24 prompts to adapt, each with what to check and what to leave out.</dd>
+            <dt><a href="pathways.html">Learning pathways</a></dt>
+            <dd>Three levels for each role, each ending with a check on real work.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>For people running it</h3>
+          <dl>
+            <dt><a href="facilitator.html">Facilitator guide</a></dt>
+            <dd>A 90-minute workshop for 12 to 15 people, with timings and what to do when things go wrong.</dd>
+            <dt><a href="champions.html">Champions guide</a></dt>
+            <dd>One page to print for colleagues who help their team.</dd>
+            <dt><a href="measurement.html">Measurement plan and dashboard</a></dt>
+            <dd>What to measure, what each measure cannot show, and a dashboard on synthetic data.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Northline is a fictional company. This is a worked example built with AI assistance on synthetic data.</p>
+      <p><a href="sources.html">Sources and limits</a> <a href="https://github.com/Fzinoo1/ai-academy-starter">Code on GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

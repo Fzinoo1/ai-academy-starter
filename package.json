@@ -1,0 +1,28 @@
+{
+  "name": "ai-academy-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A worked example of an AI learning academy for a fictional telecoms company",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "test:browser": "node --test \"tests/browser/*.test.js\"",
+    "lint": "eslint . && html-validate \"site/*.html\"",
+    "data": "node scripts/generate-data.js",
+    "screenshots": "node scripts/screenshots.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "axe-core": "^4.14.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "html-validate": "^11.30.0",
+    "playwright": "^1.66.1"
+  }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Measurement plan and dashboard | Northline AI academy</title>
+  <meta name="description" content="How the academy would be measured, with a dashboard on synthetic data.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/page-measurement.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="mark" href="index.html"><img src="icon.svg" alt="" width="32" height="32">Northline AI academy</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="pathways.html">Pathways</a></li>
+          <li><a href="module.html">Module</a></li>
+          <li><a href="assessment.html">Assessment</a></li>
+          <li><a href="prompts.html">Prompts</a></li>
+          <li><a href="facilitator.html">Workshop</a></li>
+          <li><a href="champions.html">Champions</a></li>
+          <li><a href="measurement.html" aria-current="page">Measurement</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <h1>Measurement plan and dashboard</h1>
+      <p class="lead">What the academy would measure, and an example of how the results could be shown.</p>
+      <section id="dashboard" class="dashboard" aria-labelledby="dash-title">
+        <p class="synthetic"><strong>Synthetic data.</strong> Every figure on this dashboard was made up by a script for a fictional company. None of it describes real people or results.</p>
+        <h2 id="dash-title">Dashboard: 300-person pilot, first 12 weeks</h2>
+        <noscript><p class="notice">This part of the page needs JavaScript. You can read <a href="content/synthetic-data.json">the data as a plain file</a> instead.</p></noscript>
+        <div id="app"></div>
+      </section>
+      <section aria-labelledby="plan-title">
+        <h2 id="plan-title">Measurement plan</h2>
+        <noscript><p class="notice">This part of the page needs JavaScript. You can read <a href="content/measurement.md">the plan as a plain file</a> instead.</p></noscript>
+        <div id="plan" class="prose"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Northline is a fictional company. This is a worked example built with AI assistance on synthetic data.</p>
+      <p><a href="sources.html">Sources and limits</a> <a href="https://github.com/Fzinoo1/ai-academy-starter">Code on GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

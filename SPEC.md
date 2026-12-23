@@ -33,7 +33,7 @@ A worked example of an AI learning academy for Northline, a fictional telecoms c
 - L3. Prompts can be searched by word and filtered by role, and the number of results is announced to screen readers.
 
 ### Guides
-- G1. The facilitator guide covers a 90-minute workshop for 12 to 15 people, and its timetable adds up to 90 minutes.
+- G1. The facilitator guide covers a 90-minute workshop for 12 to 15 people, and its timetable adds up to 90 minutes. It includes the practice pack the workshop needs, with answers.
 - G2. The champions guide prints on one side of A4.
 
 ### Measurement

@@ -1,0 +1,84 @@
+{
+  "title": "Using Microsoft Copilot safely and well",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "see", "type": "lesson", "title": "What Copilot can see", "minutes": 2,
+      "blocks": [
+        { "p": "Copilot writes an answer by predicting suitable words. It can use sources to help, but Microsoft is clear that its answers are not guaranteed to be factual.", "source": "privacy" },
+        { "h": "What it draws on" },
+        { "list": [
+          "Copilot Chat without a premium licence mainly uses the web, plus what you type, paste, upload or have open in the app.",
+          "With a premium licence, Copilot can also use work files, emails and meetings that you already have permission to view."
+        ], "source": "overview" },
+        { "p": "That second point has a catch. If a folder was shared too widely, Copilot may show you things you were never meant to see. If that happens, stop and tell the file's owner." },
+        { "h": "Check you are in the right place" },
+        { "p": "Sign in with your work account and look for the green shield near the New chat button. It means enterprise data protection is on. Prompts and responses are not used to train the underlying models, but they are logged, and your organisation can review them.", "source": "chat-privacy" },
+        { "p": "Copilot may also search the web. It sends Bing a short query based on your prompt, not the whole prompt unless the prompt is very short.", "source": "web-search" }
+      ]
+    },
+    {
+      "id": "prompt", "type": "prompt", "title": "Improve a weak prompt", "minutes": 4,
+      "intro": "An adviser needs to tell customers about a planned broadband outage. Add one part at a time and watch the answer change. Microsoft describes four parts: goal, context, source and expectations. Only a clear goal is required, but the others give Copilot less to guess.",
+      "source": "prompts",
+      "note": "The answers shown are written for this lesson. They are not recorded Copilot output, and Copilot will word things differently each time.",
+      "steps": [
+        { "label": "Weak prompt", "parts": [{ "text": "Write something about the outage." }], "answer": "We are aware of an outage affecting some customers. Our engineers are working hard to resolve it as quickly as possible. We apologise for any inconvenience.", "lesson": "Copilot had to guess. It assumed a fault, when this is planned work, and gave the customer nothing to act on." },
+        { "label": "Add a goal", "parts": [{ "text": "Write a text message telling customers about planned work on their broadband.", "added": true }], "answer": "Hi, we're carrying out planned work on your broadband soon. Your service may be interrupted. Thanks for your patience.", "lesson": "Now it is the right kind of message. It still does not say when, or for how long." },
+        { "label": "Add context", "parts": [{ "text": "Write a text message telling customers about planned work on their broadband." }, { "text": "They are home customers, and some work from home, so they need time to plan.", "added": true }], "answer": "Hi, we're carrying out planned work on your broadband soon. If you work from home, you may want to make other arrangements. We expect the work to take a few hours.", "lesson": "It now thinks about the reader. But look at \"a few hours\". Nobody told Copilot that. It filled a gap with a guess." },
+        { "label": "Add a source", "parts": [{ "text": "Write a text message telling customers about planned work on their broadband. They are home customers, and some work from home, so they need time to plan." }, { "text": "Use only these facts: work is on Tuesday 9 June from 1am to 5am. Broadband will be off during that time. Home phones that use broadband will also be off. Mobiles are not affected.", "added": true }], "answer": "Hi, we're carrying out planned work on Tuesday 9 June from 1am to 5am. Your broadband will be off during this time, and so will any home phone that uses broadband. Mobiles are not affected. If you work from home overnight, please plan ahead.", "lesson": "The guess has gone because the facts are there. Giving a source is the biggest single improvement in this example." },
+        { "label": "Set expectations", "parts": [{ "text": "Write a text message telling customers about planned work on their broadband. They are home customers, and some work from home, so they need time to plan. Use only these facts: work is on Tuesday 9 June from 1am to 5am. Broadband will be off during that time. Home phones that use broadband will also be off. Mobiles are not affected." }, { "text": "Keep it under 40 words, in plain English. Put the date and time first. If a fact is missing, say so instead of guessing.", "added": true }], "answer": "Tuesday 9 June, 1am to 5am: your broadband will be off for planned work. Home phones that use broadband will be off too. Mobiles are not affected.", "lesson": "Short, clear and ready to check. You still compare the date, the times and each fact with the source before it goes out." }
+      ]
+    },
+    {
+      "id": "check", "type": "spot", "title": "Spot the mistakes", "minutes": 4,
+      "intro": "A clear answer can still be wrong. Read the source, then select every sentence in the answer that you would not send. Check three things: does each number match, does each claim appear in the source, and has anything been promised?",
+      "sourceTitle": "Source: broadband fault summary, week ending 14 June",
+      "sourceLines": [
+        "Faults reported: 420",
+        "Faults reported in the previous week: 350",
+        "Fixed within two working days: 315",
+        "Main cause: damaged cable at Eastgate",
+        "Eastgate repair finished: 12 June",
+        "Refunds: under review, no decision yet"
+      ],
+      "answerTitle": "Copilot's answer",
+      "sentences": [
+        { "text": "Customers reported 420 broadband faults in the week ending 14 June.", "wrong": false, "why": "This matches the source." },
+        { "text": "That is a 17% rise on the previous week.", "wrong": true, "why": "The rise is 70 faults. 70 divided by the previous week's 350 is 20%. The 17% comes from dividing by 420, the wrong starting point." },
+        { "text": "Of these, 315 faults, or 75%, were fixed within two working days.", "wrong": false, "why": "315 divided by 420 is 75%. The source does not give the percentage, so it was right to check it." },
+        { "text": "The main cause was a damaged cable at Eastgate.", "wrong": false, "why": "This matches the source." },
+        { "text": "The Eastgate repair was finished on 12 June.", "wrong": false, "why": "This matches the source." },
+        { "text": "Affected customers will receive a refund by the end of the month.", "wrong": true, "why": "The source says refunds are under review. Copilot has turned an open question into a promise." },
+        { "text": "No further faults are expected in the Eastgate area.", "wrong": true, "why": "Nothing in the source says this. It sounds like a natural way to finish, which makes it easy to miss." }
+      ]
+    },
+    {
+      "id": "paste", "type": "sort", "title": "Decide what to leave out", "minutes": 4,
+      "intro": "A customer has complained that their router keeps restarting. You want Copilot to help word a reply. These lines are in the case note. For each one, decide whether Copilot needs it.",
+      "rule": "Northline's rule for this example: give Copilot the least it needs to do the task. Enterprise data protection covers how Microsoft handles your prompt. It does not decide whether you should have shared a customer's details in the first place. Automatic blocks help, but they cannot read the contents of a file you upload into a prompt.",
+      "source": "dlp",
+      "items": [
+        { "text": "The router has restarted several times a day since Saturday.", "paste": true, "why": "This is the problem you are replying about, and it does not identify anyone." },
+        { "text": "The customer's full name and home address.", "paste": false, "why": "The wording does not depend on who they are. Write [customer] and add the name yourself afterwards." },
+        { "text": "Account number and date of birth.", "paste": false, "why": "These identify the customer and could help someone pass security checks. Copilot does not need them to write a reply." },
+        { "text": "Engineer visits are available on Tuesday morning.", "paste": true, "why": "The reply needs this fact. Check the slot is still free before you send it." },
+        { "text": "The customer read out a card number, which was typed into the note.", "paste": false, "why": "Never paste card details. They should not be in the case note either, so report it to your team leader so that it can be removed." },
+        { "text": "The customer relies on the line for a medical alarm.", "paste": false, "why": "This is health information, so leave it out. It also matters more than the reply. Follow the priority support process now instead of drafting an email." },
+        { "text": "Wording from the public help page on restarting a router.", "paste": true, "why": "It is already public, and it gives Copilot a source to work from." },
+        { "text": "A colleague's comment that the customer is always difficult.", "paste": false, "why": "It is an opinion about a person, it would tilt the tone of the reply, and the customer could ask to see it." }
+      ]
+    },
+    {
+      "id": "finish", "type": "lesson", "title": "Three habits to keep", "minutes": 1,
+      "blocks": [
+        { "list": [
+          "Before: remove anything that identifies a person, unless your approved process says otherwise.",
+          "During: give a goal, context, a source and your expectations.",
+          "After: check numbers, names, dates and promises against the source. You are responsible for what you send."
+        ] },
+        { "p": "If you paste something you should not have, tell your team leader straight away. Early reports are easier to put right, and reporting is not a mark against you." }
+      ]
+    }
+  ]
+}
